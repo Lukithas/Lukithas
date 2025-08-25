@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Lucas Bretas 👋
 
-<!--
-**Lukithas/Lukithas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student passionate about technology and always eager to learn new things.  
+Here you'll find my journey as I explore the world of programming and development!
 
-Here are some ideas to get you started:
+## 💻 Technologies I Use
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- Python
+- C
+
+## 🚀 Projects
+
+I don't have any favorite projects yet, but stay tuned—I'm working on it!
+
+## 🌐 Connect with Me
+
+- [GitHub](https://github.com/Lukithas)
+- [Instagram](https://www.instagram.com/lukithasbretas/?next=%2F)
+- [LinkedIn](https://www.linkedin.com/in/lucas-bretas-451263357/)
+
+## 🎮 Hobbies
+
+When I'm not coding, you can find me:
+- Watching series and movies
+- Playing video games
+- Enjoying some downtime at home
+
+---
+
+Thanks for visiting my profile!
