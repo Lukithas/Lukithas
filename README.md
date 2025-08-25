@@ -1,6 +1,6 @@
 # Hi there, I'm Lucas Bretas 👋
 
-I'm a student passionate about technology and always eager to learn new things.  
+I'm a student at UNICEUB passionate about technology and always eager to learn new things.  
 Here you'll find my journey as I explore the world of programming and development!
 
 ## 💻 Technologies I Use
